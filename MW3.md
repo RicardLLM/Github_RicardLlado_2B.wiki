@@ -13,6 +13,7 @@ En Difícil encontramos los mapas de Bootleg , Hardhat , OutPost y Fallen.
 
 En Veterano encontramos los mapas de Lockdown , Arkaden , Downturn y Baakara.
 
+La segunda parte que tiene Operaciones Especiales son unas misiones que has de ir de un Punto A a un Punto B lo mas rápido posible eliminando a todos los enemigos que hay por el camino, la dificulta que hay es que tienes tiempo para hacer la misiones.
 
 
 Multijugador MW3
