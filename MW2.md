@@ -13,6 +13,12 @@ En el Acto III encontramos el cierre de esta parte de la campaña con las siguie
 
 # Multiplayer
 
+## Rangos
+
+El sistema de rangos funciona exactamente igual que en los dos juegos anteriores. Es decir, mientras el jugador está en partidas se ganara experiencia. Al llegar a una cantidad exacta de experiencia el jugador subirá de nivel, hay un total de 70 niveles en Call of Duty: Modern Warfare 2. También hay 10 prestigios. Y se desbloquearan 5 espacios más para clases personalizadas al alcanzar el noveno.
+
+## Modos de Juego
+
 ### Duelo a muerte: Es un modo de todos contra todos. Para ganar hay que llegar a 1500 puntos. Los tres primeros jugadores ganan.
 
 ### Duelo a muerte por equipos : Dos equipos de 6 jugadores se enfrentarán hasta que uno de ellos logre puntuar 7500 puntos.
