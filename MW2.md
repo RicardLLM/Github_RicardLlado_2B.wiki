@@ -1,6 +1,16 @@
-Bienvenido a la wiki MW2 .
+# Bienvenido a la wiki MW2 .
 
 ![### MW2](https://www.levelup.com/uploads/images/639092.png)
+
+# Campaña
+## Misiones
+### Acto I
+En el Acto I aremos las siguientes misiones; Otro día la misma mierda , Jugador de equipo , Máximo riesgo , Nada de ruso y Aterrizaje.
+### Acto II
+En el Acto II encontramos otras misiones que siguen con la historia que son ; Wolverines, El avispero , Éxodo, El único día fácil... fue ayer , El gulag y Por propia voluntad .
+### Acto III
+En el Acto III encontramos el cierre de esta parte de la campaña con las siguientes misiones ; Contingencia , Segundo sol , Whiskey Hotel , Cabos sueltos , El enemigo de mi enemigo , Como en los viejos tiempos y Fin de partida. 
+
 # Multiplayer
 
 ### Duelo a muerte: Es un modo de todos contra todos. Para ganar hay que llegar a 1500 puntos. Los tres primeros jugadores ganan.
