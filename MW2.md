@@ -1,8 +1,6 @@
-Bienvenido a la wiki MW2 y MW3.
+Bienvenido a la wiki MW2 .
 
 ![### MW2](https://www.levelup.com/uploads/images/639092.png)
-![### MW3](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.mobygames.com%2Fgame%2Fcall-of-duty-mw3%2Fcover-art%2FgameCoverId%2C231297%2F&psig=AOvVaw31Pk6D3UaejCF4klju2-EA&ust=1602771772383000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLi4r6OktOwCFQAAAAAdAAAAABA4)
-
 # Multiplayer
 
 ### Duelo a muerte: Es un modo de todos contra todos. Para ganar hay que llegar a 1500 puntos. Los tres primeros jugadores ganan.
