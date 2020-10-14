@@ -1,3 +1,6 @@
 # Bienvenido a la Wiki de MW2 y MW3.
 
 ![ MW3](https://img.resized.co/dexerto/eyJkYXRhIjoie1widXJsXCI6XCJodHRwczpcXFwvXFxcL2ltYWdlcy5kZXhlcnRvLmVzXFxcL3VwbG9hZHNcXFwvYXJ0aWNsZXNcXFwvTVcyLU1XMy1Db3ZlcnMuanBnXCIsXCJ3aWR0aFwiOlwiXCIsXCJoZWlnaHRcIjpcIlwiLFwiZGVmYXVsdFwiOlwiaHR0cHM6XFxcL1xcXC9zMy1ldS13ZXN0LTEuYW1hem9uYXdzLmNvbVxcXC9wcGx1cy5pbWFnZXMuZGV4ZXJ0by5jb21cXFwvdXBsb2Fkc1xcXC8yMDE5XFxcLzExXFxcLzExMjE0OTQzXFxcL3BsYWNlaG9sZGVyLmpwZ1wiLFwib3B0aW9uc1wiOltdfSIsImhhc2giOiI3ZTliYzFiYjk3NDkwYTIwNDg3NDg0OWIxMjcwMTZkYWIwYmRlM2I5In0=/mw2-mw3-covers.jpg)
+
+[Wiki MW2](https://github.com/RicardLLM/Github_RicardLlado_2B/wiki/MW2)
+
