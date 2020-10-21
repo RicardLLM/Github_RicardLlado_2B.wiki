@@ -4,4 +4,4 @@
 
 [Wiki MW2](https://github.com/RicardLLM/Github_RicardLlado_2B/wiki/MW2)
 
-[MW3 WIKI](https://github.com/RicardLLM/Github_RicardLlado_2B/wiki/MW3)
+[Wiki MW3](https://github.com/RicardLLM/Github_RicardLlado_2B/wiki/MW3)
